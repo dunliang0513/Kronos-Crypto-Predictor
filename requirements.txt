@@ -1,0 +1,11 @@
+numpy
+pandas
+torch
+
+einops==0.8.1
+huggingface_hub
+matplotlib==3.9.3
+pandas==2.2.2
+tqdm==4.67.1
+
+ccxt
